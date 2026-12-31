@@ -1599,6 +1599,23 @@
       "actual": null,
       "completed": null,
       "notes": ""
+    },
+    {
+      "id": 101,
+      "level": 10,
+      "topic": "Advanced engineering",
+      "title": "Reverse-engineer the Dolphin state machine and create custom animations & behaviour",
+      "difficulty": "Expert",
+      "equipment": "Computer, official firmware source & toolchain, qFlipper/CLI, microSD card, pixel/animation editor",
+      "estimate": 0.0,
+      "week": 51,
+      "start": "2027-12-20",
+      "end": "2027-12-26",
+      "status": "Not started",
+      "actual": null,
+      "completed": null,
+      "notes": "",
+      "summary": "Reverse-engineer the Dolphin's firmware behaviour, document its complete state machine (XP thresholds, daily deed caps, mood/butthurt decay timers, and weighted animation selection), inspect and decode its saved on-device state, and create your own original animations with customized behaviour."
     }
   ],
   "hardware": [

@@ -1,9 +1,9 @@
 # Flipper Labs — Project 0
 
 **Target domain:** `flipper.labs.pt`  
-**Challenge:** 100 progressively harder Flipper Zero projects in 2027, plus Project 0 (this website).
+**Challenge:** 101 progressively harder Flipper Zero projects in 2027, plus Project 0 (this website).
 
-A dependency-free, self-hostable website and public portfolio. All 100 project records, the 52-equipment readiness schedule, the initial €424 incremental budget and the weekly schedule come from the challenge workbook. The site also includes a lab journal and a technical reference to the dolphin firmware system.
+A dependency-free, self-hostable website and public portfolio. All 101 project records, the 52-equipment readiness schedule, the initial €424 incremental budget and the weekly schedule come from the challenge workbook and custom capstone additions. The site also includes a lab journal and a technical reference to the dolphin firmware system.
 
 ## 1. Run locally
 
@@ -71,7 +71,7 @@ The published data is the JSON file, not browser local storage. Browser storage 
 
 ### Marking Project 0 complete
 
-After the site is live at `flipper.labs.pt`, open Project 0, select **Done**, add your deployment notes and public project URL, export and commit `progress.json`. Project 0 remains separate from the 100-project target.
+After the site is live at `flipper.labs.pt`, open Project 0, select **Done**, add your deployment notes and public project URL, export and commit `progress.json`. Project 0 remains separate from the 101-project target.
 
 ### Privacy and lawful use
 
@@ -95,7 +95,7 @@ For Git-managed hosting you can deploy from a checkout or automate copying `docs
 | `docs/index.html` | Application shell and navigation |
 | `docs/styles.css` | Responsive visual design |
 | `docs/app.js` | Dashboard, project/hardware editing, schedule, journal and export/import logic |
-| `docs/roadmap.json` | 100 project and 52 equipment records, derived from the challenge workbook |
+| `docs/roadmap.json` | 101 project and 52 equipment records, derived from the challenge workbook plus custom additions |
 | `docs/progress.json` | Published mutable progress snapshot (replace after each update) |
 | `docs/CNAME` | GitHub Pages custom domain |
 | `docs/.nojekyll` | Disable Jekyll processing |
