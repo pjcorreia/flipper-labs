@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "updatedAt": null,
+  "updatedAt": "2026-12-31T09:49:00Z",
   "projects": {
     "0": {
-      "status": "In progress",
-      "actual": null,
-      "completed": null,
-      "notes": "Website prepared for deployment. Publish to GitHub Pages or your own web server, then mark Project 0 complete.",
-      "link": ""
+      "status": "Done",
+      "actual": 0,
+      "completed": "2026-12-31",
+      "notes": "Deployed Flipper Labs portfolio and 2027 roadmap to GitHub Pages (pjcorreia/flipper-labs) with custom domain flipper.labs.pt.",
+      "link": "https://github.com/pjcorreia/flipper-labs"
     }
   },
   "hardware": {}
