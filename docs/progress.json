@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "updatedAt": null,
+  "projects": {
+    "0": {
+      "status": "In progress",
+      "actual": null,
+      "completed": null,
+      "notes": "Website prepared for deployment. Publish to GitHub Pages or your own web server, then mark Project 0 complete.",
+      "link": ""
+    }
+  },
+  "hardware": {}
+}

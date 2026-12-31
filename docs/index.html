@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Flipper Labs — a 100-project hands-on electronics, embedded systems and wireless communication challenge for 2027.">
+  <meta name="theme-color" content="#161d22">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <title>Flipper Labs | 100 Projects 2027</title>
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <div class="layout">
+    <aside class="sidebar">
+      <a class="brand" href="#dashboard"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>FLIPPER<span class="brand-accent">LABS</span><small>flipper.labs.pt</small></span></a>
+      <div class="nav-label">2027 CHALLENGE</div>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#dashboard" data-page="dashboard"><span class="nav-icon">▦</span> Dashboard</a>
+        <a href="#projects" data-page="projects"><span class="nav-icon">☑</span> Projects <span class="nav-count">100</span></a>
+        <a href="#hardware" data-page="hardware"><span class="nav-icon">▤</span> Hardware <span class="nav-count">52</span></a>
+        <a href="#schedule" data-page="schedule"><span class="nav-icon">▧</span> Weekly schedule</a>
+        <a href="#journal" data-page="journal"><span class="nav-icon">≡</span> Lab journal</a>
+        <a href="#dolphin" data-page="dolphin"><span class="nav-icon">◈</span> Dolphin reference</a>
+      </nav>
+      <div class="sidebar-bottom"><a href="#publish" data-page="publish"><span class="nav-icon">↗</span> Publish updates</a><p>Personal learning lab.<br>Own or authorized equipment only.</p></div>
+    </aside>
+    <main id="content" class="main" tabindex="-1">
+      <header class="topbar"><div><span class="crumb">FLIPPER LABS /</span> <span id="breadcrumb">Dashboard</span></div><div class="top-actions"><span id="sync-label" class="sync"><i></i> Published</span><button id="draft-toggle" class="btn primary" type="button">Edit draft</button></div></header>
+      <div id="draft-banner" class="draft-banner" hidden><span><strong>Local draft</strong> Changes are stored in this browser until you publish the JSON file.</span><button id="quick-export" class="btn small" type="button">Export progress.json</button></div>
+      <div id="status-message" class="status-message" role="status" aria-live="polite"></div>
+      <section id="view" class="view" aria-live="off"><div class="loading">Loading the lab roadmap…</div></section>
+      <footer>Flipper Labs · 2027 · Independent personal learning project, not affiliated with Flipper Devices.</footer>
+    </main>
+  </div>
+  <dialog id="detail-dialog" aria-labelledby="dialog-title"><div id="dialog-body"></div></dialog>
+  <input id="import-file" type="file" accept="application/json,.json" hidden>
+  <noscript>This site needs JavaScript to display the project roadmap and progress.</noscript>
+</body>
+</html>
